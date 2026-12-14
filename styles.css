@@ -227,7 +227,7 @@ p { margin: 0; max-width: 64ch; }
 /* Logo oficial do guia de marca — arquivo do usuário, recortado, não um
    traço redesenhado. .wordmark-img troca por página nas Soluções, via
    atributo src (ver .wordmark-img[data-territorio] em cada página). */
-.wordmark-img { height: 84px; width: auto; display: block; }
+.wordmark-img { height: 76px; width: auto; display: block; }
 .foot .wordmark-img { height: 72px; }
 
 .nav-links {
@@ -801,4 +801,4 @@ footer a { color: var(--ink-2); text-decoration: none; }
 @media (hover:hover) { .rc-feat:hover .rc-title { text-decoration: underline; text-underline-offset: 4px; } }
 .rc-feat:focus-visible { outline: 2px solid var(--allevo); outline-offset: 4px; }
 
-@media (max-width: 780px) { .wordmark-img { height: 62px; } }
+@media (max-width: 780px) { .wordmark-img { height: 58px; } }
