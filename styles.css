@@ -15,12 +15,11 @@
   --line:       #E2DFD9;
   --line-2:     #C9C5BD;
 
-  /* A voz da interface — turquesa Allevo (paleta de comunicação do guia).
-     Faz o papel que o vermelho faz na Royal Canin: título, botão, navegação.
-     Fica entre o azul (ciência) e o verde da categoria, sem cair no agro. */
-  --allevo:     #007A87;  /* 5.08:1 sobre branco — texto e fundo de botão */
-  --allevo-dk:  #00606B;  /* hover */
-  --allevo-sf:  #E3F2F3;
+  /* A voz da interface — vermelho, o mesmo tom dos títulos da Royal Canin
+     (#E2001A) e do logo. Título, botão, navegação. */
+  --allevo:     #E2001A;  /* 4.94:1 sobre branco — texto e fundo de botão */
+  --allevo-dk:  #B80015;  /* hover */
+  --allevo-sf:  #FDE8EA;
 
   /* Creme de levedura — o amarelo da matéria-prima (creme de cana / chope).
      Só como FUNDO de bloco, sempre com texto escuro (10.6:1). Nunca como texto
@@ -79,14 +78,14 @@
   --white: #FFFFFF; --paper: #F7F6F3; --paper-2: #EDEBE6;
   --ink: #16181A; --ink-2: #3E4247; --muted: #6C7076;
   --line: #E2DFD9; --line-2: #C9C5BD;
-  --allevo: #007A87; --allevo-dk: #00606B; --allevo-sf: #E3F2F3;
+  --allevo: #E2001A; --allevo-dk: #B80015; --allevo-sf: #FDE8EA;
   --imun: #2B5B8C; --mos: #1B7A62; --fos: #9C4C24; --umami: #8A6408;
 }
 :root[data-theme="dark"] {
   --white: #131517; --paper: #191C1F; --paper-2: #212528;
   --ink: #F2F1EE; --ink-2: #C6C9CD; --muted: #969AA0;
   --line: #2E3235; --line-2: #414649;
-  --allevo: #4FC1CC; --allevo-dk: #7DD3DB; --allevo-sf: #12282B;
+  --allevo: #FF5A6A; --allevo-dk: #FF8A95; --allevo-sf: #2E1416;
   --imun: #7CB0E6; --mos: #4FC3A1; --fos: #E8975C; --umami: #E5C255;
 }
 
@@ -228,8 +227,8 @@ p { margin: 0; max-width: 64ch; }
 /* Logo oficial do guia de marca — arquivo do usuário, recortado, não um
    traço redesenhado. .wordmark-img troca por página nas Soluções, via
    atributo src (ver .wordmark-img[data-territorio] em cada página). */
-.wordmark-img { height: 44px; width: auto; display: block; }
-.foot .wordmark-img { height: 48px; }
+.wordmark-img { height: 84px; width: auto; display: block; }
+.foot .wordmark-img { height: 72px; }
 
 .nav-links {
   max-width: var(--spine); margin-inline: auto;
@@ -787,9 +786,9 @@ footer a { color: var(--ink-2); text-decoration: none; }
 .rc-note { margin: 0; font-size: 12.5px; color: var(--muted); }
 
 /* 5 / 7 · faixas */
-.rc-band { background: var(--creme); padding: clamp(48px, 6vw, 88px) var(--pad); text-align: center; }
+.rc-band { background: var(--allevo); padding: clamp(48px, 6vw, 88px) var(--pad); text-align: center; }
 .rc-band p { margin: 0 auto; max-width: 30ch; font-family: var(--display); font-size: clamp(22px, 2.7vw, 34px);
-  line-height: 1.25; letter-spacing: -0.02em; color: var(--ink); }
+  line-height: 1.25; letter-spacing: -0.02em; color: #FFFFFF; }
 .rc-band--light { background: var(--paper); }
 .rc-band--light p { color: var(--allevo); }
 
@@ -801,3 +800,5 @@ footer a { color: var(--ink-2); text-decoration: none; }
 .rc-feat p { margin: 10px 0 0; color: var(--ink-2); font-size: 15.5px; }
 @media (hover:hover) { .rc-feat:hover .rc-title { text-decoration: underline; text-underline-offset: 4px; } }
 .rc-feat:focus-visible { outline: 2px solid var(--allevo); outline-offset: 4px; }
+
+@media (max-width: 780px) { .wordmark-img { height: 62px; } }
